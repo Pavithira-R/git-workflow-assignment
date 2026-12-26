@@ -1,0 +1,12 @@
+[project]
+name = "git-workflow-calculator"
+version = "0.1.0"
+description = "A small command-line calculator used to practise Git workflows"
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
