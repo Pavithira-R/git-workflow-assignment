@@ -16,6 +16,12 @@ It is based on a tutorial from my Web Application Development module (INTE 21323
 | Undoing a commit safely with `git revert` | [Commit 7cd37f1](https://github.com/Pavithira-R/git-workflow-assignment/commit/7cd37f1) |
 | Keeping unwanted files out of the repository | [.gitignore](.gitignore) |
 
+## Commit graph
+
+This is the history up to pull request #5. It shows the branches, the merges, the resolved conflict and the revert.
+
+![Commit graph showing the branches and merges in this repository](docs/images/commit-graph.png)
+
 ## How the merge conflict happened
 
 1. `branchA` and `branchB` both started from the same commit on `main`, where `conflict_file.txt` was empty.
